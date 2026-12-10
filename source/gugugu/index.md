@@ -18,10 +18,9 @@ math: true
 
 {% note info %}
 
-修板子：
+补题：
 
-- 添加：FWT，点分树，LCT。
-- [区间线性基](https://github.com/KisuraOP/XCPC-Templates/blob/main/templates/05-数学/线性基/Basis_Range_Count.cpp)，可以用 [CF1100F](https://www.luogu.com.cn/problem/CF1100F) 优化到 2log。
+- [The 4th Universal Cup Semifinals](https://qoj.ac/contest/4576)：A，H，I
 
 {% endnote %}
 
