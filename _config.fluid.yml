@@ -563,13 +563,13 @@ index:
 # Post Page
 #---------------------------
 post:
-  banner_img: https://moe.jitsu.top/img/?sort=pc
+  banner_img: https://t.alcy.cc/pc/
   banner_img_height: 100
   banner_mask_alpha: 0.3
 
   # 文章在首页的默认封面图，当没有指定 index_img 时会使用该图片，若两者都为空则不显示任何图片
   # Path of the default post cover when `index_img` is not set. If both are empty, no image will be displayed
-  default_index_img: https://moe.jitsu.top/img/?sort=pc
+  default_index_img: https://t.alcy.cc/pc/
 
   # 文章标题下方的元信息
   # Meta information below title
@@ -932,7 +932,7 @@ discuss:
 # Archive Page
 #---------------------------
 archive:
-  banner_img: https://moe.jitsu.top/img/?sort=pc
+  banner_img: https://t.alcy.cc/pc/
   banner_img_height: 100
   banner_mask_alpha: 0.3
 
@@ -943,7 +943,7 @@ archive:
 #---------------------------
 category:
   enable: true
-  banner_img: https://moe.jitsu.top/img/?sort=pc
+  banner_img: https://t.alcy.cc/pc/
   banner_img_height: 100
   banner_mask_alpha: 0.3
 
@@ -972,7 +972,7 @@ category:
 #---------------------------
 tag:
   enable: true
-  banner_img: https://moe.jitsu.top/img/?sort=pc
+  banner_img: https://t.alcy.cc/pc/
   banner_img_height: 100
   banner_mask_alpha: 0.3
   tagcloud:
@@ -1012,7 +1012,7 @@ about:
 # Custom Page through `hexo new page`
 #---------------------------
 page:
-  banner_img: https://moe.jitsu.top/img/?sort=pc
+  banner_img: https://t.alcy.cc/pc/
   banner_img_height: 100
   banner_mask_alpha: 0.3
 
@@ -1026,7 +1026,7 @@ gugugu:
 #---------------------------
 page404:
   enable: true
-  banner_img: https://moe.jitsu.top/img/?sort=pc
+  banner_img: https://t.alcy.cc/pc/
   banner_img_height: 100
   banner_mask_alpha: 0.3
   # 重定向到首页的延迟(毫秒)
